@@ -1,0 +1,1 @@
+# Lista de Requerimientos Técnicos de Hardware Y software
