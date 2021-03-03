@@ -22,5 +22,7 @@ Manero de Logística De transporte con empresas de Colombia
 
  ## [1.Requerimientos No funcionales  ](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Requerimientos-No-funcionales)
 
+ ## [2.Requerimientos Técnicos de Software y hardware](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Requerimientos-Tecnicos)
+
 
 
