@@ -4,4 +4,4 @@ Hosting dedicado o un vps que soporte trafico como posibles ataque de piratas in
 
 Ultima versión de Framework tanto de Backend somo de Front-end a utilizar.
 
-Desarrollo a la medida.
+Conexiones a apis de terceros
