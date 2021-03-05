@@ -22,6 +22,10 @@ blog corporativo
 2.Administración Productos
 
  * Eliminar, añadir productos
+
+3. Manejo logística envíos(empresa transportadora).
+
+4.Manejo inventarios
  
 
 
