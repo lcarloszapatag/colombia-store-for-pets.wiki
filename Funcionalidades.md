@@ -2,6 +2,8 @@
 
 Catalogo de productos
 
+Ficha del producto 
+
 Registro a la tienda
 
 carrito de compra
@@ -15,9 +17,11 @@ blog corporativo
 
 # Back office 
 
-Administración de categorías
+1.Administración de categorías de productos
 
-Administración Productos
+2.Administración Productos
 
+ * Eliminar, añadir productos
+ 
 
 
