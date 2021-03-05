@@ -30,5 +30,7 @@ Manero de Logística De transporte con empresas de Colombia
 
 ## [5. Video del Proyecto](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Presentaci%C3%B3n-video-Proyecto)
 
+## [6:Cronograma]
+
 
 
