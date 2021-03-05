@@ -19,5 +19,7 @@ Welcome to the colombia-store-for-pets wiki!
 
 ## [6.Cronograma](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Cronograma)
 
+## [7.Demo proyecto]
+
 
 
