@@ -26,5 +26,7 @@ Manero de Logística De transporte con empresas de Colombia
 
 ## [3.Requerimientos Funcionales](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Requerimientos-Funcionales)
 
+## [4.Funcionalidades Back-front office de la tienda](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Funcionalidades)
+
 
 
