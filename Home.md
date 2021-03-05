@@ -4,20 +4,7 @@ Welcome to the colombia-store-for-pets wiki!
 
 # Tienda virtual Colombia-store-for-pets_Caracteristicas:
 
-
-Gestión de productos
-
-manejos de inventarios
-
-Venta de productos mascotas
-
-Carrito de compra
-
-Lista de deseos
-
-Integración con pasarelas de pago de Colombia
-
-Manero de Logística De transporte con empresas de Colombia
+ * Se realizara una tienda virtual o comercio electrónico de venta de productos  ,que se integre tanto a herramientas de marketing como de logística. Que cuente con los siguientes pasos :
 
 
  ## [1.Requerimientos No funcionales  ](https://github.com/lcarloszapatag/colombia-store-for-pets/wiki/Requerimientos-No-funcionales)
