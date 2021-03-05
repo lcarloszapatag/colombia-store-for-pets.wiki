@@ -1,0 +1,1 @@
+`Wicki que explica los requerimientos funcionales del sistema`
