@@ -26,6 +26,9 @@ blog corporativo
 3. Manejo logística envíos(empresa transportadora).
 
 4.Manejo inventarios
- 
+   
+ * Notificación correo si hay pocos productos
+
+ * Notificación de correo  si hay venta de productos
 
 
