@@ -1,19 +1,19 @@
 # front-office 
 
-Catalogo de productos
+1 .Catalogo de productos
 
-Ficha del producto 
+2. Ficha del producto 
 
-Registro a la tienda
+3 .Registro a la tienda
 
-carrito de compra
+4. carrito de compra
 
-formularios de contacto
+5. formularios de contacto
 
 
-Lista de deseos 
+6. Lista de deseos 
 
-blog corporativo
+8. blog corporativo
 
 # Back office 
 
