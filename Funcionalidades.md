@@ -1,4 +1,4 @@
-# front-office 
+# Front-office 
 
 Primera versión móvil:
 > primer pantallazo versión móvil
