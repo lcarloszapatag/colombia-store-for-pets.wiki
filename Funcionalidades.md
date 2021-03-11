@@ -1,5 +1,9 @@
 # front-office 
 
+
+
+![primera versión de la tienda móvil](https://github.com/lcarloszapatag/colombia-store-for-pets/blob/main/version%20movil2.png?raw=true)
+
 1.Catalogo de productos
 
 2.Ficha del producto 
