@@ -1,12 +1,11 @@
 # front-office 
 
-
+Primera versión móvil:
+> primer pantallazo versión móvil
 
 ![primera versión de la tienda móvil](https://github.com/lcarloszapatag/colombia-store-for-pets/blob/main/version%20movil2.png?raw=true)
 
-Primera versión móvil:
 
-> primer pantallazo versión móvil
 
 1.Catalogo de productos
 
